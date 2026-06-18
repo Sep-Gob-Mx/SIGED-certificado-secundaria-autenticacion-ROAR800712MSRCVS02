@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-ROAR800712MSRCVS02
+ROAR800712MSRCVS02
